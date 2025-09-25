@@ -6,13 +6,12 @@ A structured repository for solving LeetCode problems in Kotlin to improve progr
 
 ```
 LeetCodeProblems/
-├── problems/
-│   ├── easy/           # Easy difficulty problems
-│   ├── medium/         # Medium difficulty problems
-│   ├── hard/           # Hard difficulty problems
-│   └── templates/      # Template files for new solutions
-├── docs/               # Documentation and notes
-├── src/                # Main source files
+├─ src/
+|   ├──problems/
+│       ├── easy/           # Easy difficulty problems
+│       ├── medium/         # Medium difficulty problems
+│       ├── hard/           # Hard difficulty problems
+│       └── templates/      # Template files for new solutions
 └── README.md          # This file
 ```
 
