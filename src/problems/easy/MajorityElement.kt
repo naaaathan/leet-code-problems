@@ -9,16 +9,33 @@
  * You may assume that the majority element always exists in the array.
  * 
  * Approach:
- * ?
+ * Create a Map which contains the key the number of the array and the value which is the number of ocurrences of thhis number in the array
+ * We start the map with each entry associated with 0. And then we go through the entries of the Map and save the major number of ocurrences
  * 
- * Time Complexity: ?
- * Space Complexity: ?
+ * Time Complexity: O(n)
+ * Space Complexity: O(n)
  */
 
 class Solution {
     fun majorityElement(nums: IntArray): Int {
-        // TODO: Implement solution
-        return 0
+
+        val numberRecurrence : MutableMap<Int,Int> = nums.toHashSet().associateWith { 0 }.toMutableMap()
+
+        for (num in nums){
+            numberRecurrence.put(num, numberRecurrence.get(num)!! + 1)
+        }
+
+        var maxKey : Int? = null
+        var maxValue = Int.MIN_VALUE
+
+        for((k,v) in numberRecurrence){
+            if(v > maxValue){
+                maxValue = v
+                maxKey = k
+            }
+        }
+
+        return maxKey!!
     }
 }
 
